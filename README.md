@@ -64,17 +64,28 @@ The demo uses a fictional equipment delivery and installation scenario. When rep
 | Simulated reservations and budget exhaustion | [budget.ts](src/budget.ts) |
 | Version-bound review and separate external authority | [review.ts](src/review.ts) |
 | Selected real-project source excerpt: reservation envelope validation | [reservation-excerpt.ts](src/reservation-excerpt.ts) |
+| Real-project-derived structured output and frozen revision validation | [structured-reasoning.ts](src/excerpts/structured-reasoning.ts) |
+| Real-project-derived pre-call reservation, usage reconciliation and safety fence | [replay-budget.ts](src/excerpts/replay-budget.ts) |
+| Real-project-derived aggregate calibration and discrepancy gates | [calibration-gate.ts](src/excerpts/calibration-gate.ts) |
 | Fictional examples and executable checks | [scenarios.ts](fixtures/scenarios.ts), [tests](tests/) |
+
+## What the initial model evaluation taught us
+
+The private project's initial ten-case real-model calibration completed 45 candidate model calls. The original independent audit found no fabricated citations but 12 unsupported claim or gap judgments, and no case passed the strict full-correctness standard. An evidence-metadata asymmetry in the audit protocol was subsequently identified; the corrected cohort remained incomplete at the documented checkpoint. No improvement or production readiness is claimed.
+
+[Historical calibration and engineering learnings →](docs/historical-calibration.md)
+
+[How autonomy is earned, not assumed →](docs/autonomy.md)
 
 ## Verification
 
-The showcase was executed locally on Node 24: **29 tests passed** and **6/6 fictional scenarios passed**. Run the commands to reproduce the results. The GitHub Actions workflow is configured to rerun them on commits and pull requests.
+The showcase was executed locally on Node 24: **47 tests passed** and **6/6 fictional scenarios passed**. Run the commands to reproduce the results. The GitHub Actions workflow is configured to rerun them on commits and pull requests.
 
 These are deterministic fixture and policy checks, not empirical LLM performance measurements or tests of the private hosted system. The fixture reasoner does not call a language model. Every source record is already normalized; evidence admission and citation existence do not establish that an underlying statement is true.
 
 ## Provenance and boundaries
 
-The original private project contains more extensive operational knowledge, entity investigation, bounded reasoning, intervention, budget and benchmark implementations. This repository is intentionally **not a clone**. Most showcase modules are newly authored, simplified reference implementations of the inspected architectural patterns; one standalone reservation-validation excerpt is adapted directly from the original source. See [source mapping](docs/source-mapping.md) and [evaluation design](docs/evaluation.md).
+The original private project contains more extensive operational knowledge, entity investigation, bounded reasoning, intervention, budget and benchmark implementations. This repository is intentionally **not a clone**. Most showcase modules are newly authored, simplified reference implementations of the inspected architectural patterns; standalone reservation, structured-decision, replay-budget and aggregate gate excerpts are adapted from the original source. The excerpts are independently runnable with fictional inputs; they are not integrated with the offline demonstration as a production runtime. See [source mapping](docs/source-mapping.md) and [evaluation design](docs/evaluation.md).
 
 Implemented here: local evidence scoping and time cutoffs, deterministic fixture orchestration, fail-closed handle validation, simulated exposure limits, internal decision policy, version-bound review receipts, and runnable tests.
 

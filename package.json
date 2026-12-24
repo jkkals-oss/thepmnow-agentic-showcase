@@ -1,0 +1,13 @@
+{
+  "name": "thepmnow-agentic-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline reference implementation of evidence-bound operational intelligence",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test tests/*.test.ts",
+    "evaluate": "node src/evaluate.ts"
+  }
+}
